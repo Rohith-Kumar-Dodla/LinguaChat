@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "username": "Rohith",
+    "password": "password123",
+    "name": "Rohith",
+    "preferences": {
+      "textSendLang": "en-US",
+      "voiceSendLang": "en-US",
+      "listeningLang": "ml-IN",
+      "subtitleLang": "en-US"
+    }
+  },
+  {
+    "id": "2",
+    "username": "Raja",
+    "password": "password123",
+    "name": "Raja",
+    "preferences": {
+      "textSendLang": "en-US",
+      "voiceSendLang": "en-US",
+      "listeningLang": "ta-IN",
+      "subtitleLang": "en-US"
+    }
+  }
+]

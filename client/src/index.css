@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Custom Colors for WhatsApp Style */
+@theme {
+  --color-wa-green: #25D366;
+  --color-wa-dark-green: #075E54;
+  --color-wa-teal: #128C7E;
+  --color-wa-light-green: #DCF8C6;
+  --color-wa-bg: #E5DDD5;
+  --color-wa-chat-bg: #efeae2;
+  --color-wa-message-sent: #dcf8c6;
+  --color-wa-message-received: #ffffff;
+  --color-wa-green-vibrant: #25D366;
+}
+
+@keyframes progress-mock {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+.animate-progress-mock {
+  animation: progress-mock 30s linear infinite;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
